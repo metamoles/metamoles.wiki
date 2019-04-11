@@ -1,5 +1,7 @@
 Welcome to the MetaMolEs wiki!
 
+[Check out our living timeline!](https://docs.google.com/spreadsheets/d/14DT2Sn6kMWYbNFirMhwMfuJCI-ZYt5gXtRWWh5a4olQ/edit?usp=sharing)
+
 Our team is working like moles digging through tons of available (back)ground data to reach the best metabolic path for the desired metabolite synthesis.
 
 Our purpose is to create **A tool that suggests enzymes with predicted promiscuous activity specific to a compound of interest based on activity to chemically similar compounds.** The chemical similarity of products is calculated using RDKit which contains methods for molecule fingerprinting and Tanimoto similarity index comparisons of fingerprinted molecules.
