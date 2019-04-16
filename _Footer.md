@@ -1,1 +1,1 @@
-Got some questions? Contact us via [issues](https://github.com/theicechol/metamoles/issues)
+Got some questions? Contact us via [issues](https://github.com/metamoles/metamoles/issues)
